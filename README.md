@@ -13,4 +13,7 @@ fromRoman("mcmxciv"); // 1994
 throw a `RangeError`. A number outside 1 to 3999, or not whole, does too. A value of the wrong type
 throws a `TypeError`.
 
+Each version is linked to the commit it was published from, and is released only once another
+account's check has confirmed that link (`commons-policy.yaml`).
+
 MIT license.
