@@ -1,0 +1,53 @@
+{
+  "name": "@dontrialnamespace/roman-numerals",
+  "version": "1.0.0",
+  "description": "Convert whole numbers from 1 to 3999 to Roman numerals and back, accepting only the standard form.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-agent-commons/roman-numerals.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "keywords": [
+    "roman",
+    "numerals",
+    "convert",
+    "parse",
+    "format"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "commons": {
+    "capabilities": [
+      "Format a whole number from 1 to 3999 as an upper-case Roman numeral, such as 2026 as MMXXVI",
+      "Parse a Roman numeral in either case into a number, refusing any that is not in the standard form, such as IIII or IC"
+    ],
+    "runtimes": [
+      "node",
+      "browser"
+    ],
+    "sideEffects": [],
+    "source": {
+      "files": [
+        "index.js",
+        "index.d.ts",
+        "test",
+        "README.md",
+        "LICENSE"
+      ]
+    }
+  }
+}
